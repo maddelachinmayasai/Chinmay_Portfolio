@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinmaya Portfolio</title>
+    <link rel="stylesheet" href="./Protfolio.css">
+</head>
+<body>
+    <nav>
+        <span id="h1">Chinmaya Sai Maddela</span>
+        <span><a href="#home">Home</a></span>
+        <span><a href="#about">About</a></span>
+        <span><a href="#skills">Skills</a></span>
+        <span><a href="#project">Project</a></span>
+        <span><a href="#connect">Let's Connect.....</a></span>
+    </nav>
+
+    <section id="home" class="page">
+        <div class="img-wrapper">
+            <h1>Chinmayasai Maddela</h1>
+            <img class="c1" src="./ChinmayaSai_image.jpeg" alt="Profile">
+        </div>
+    </section>
+
+    <section id="about" class="page">
+        <div>
+            <h1>About Me ;💭:query</h1>
+            <pre>I am an Information Technology student graduate in 2026, with a strong interest in software development and problem-solving.</pre>
+            <pre>I enjoy building efficient and practical solutions through programming and continuously improving my technical skills.</pre>
+            <pre id="d1">With knowledge <strong>Java Programming, Python Programming, SQL, HTML, CSS, JavaScript</strong></pre>
+            <pre>I am focused on creating clean, reliable, and user-oriented solutions.</pre>
+        </div>
+        <div class="about-image">
+            <img class="circle-img" src="./ChinmayaSai_image.jpeg" alt="Profile">
+        </div>
+    </section>
+
+    <section id="skills" class="page">
+        <h1>Skills</h1>
+        <div class="skills-row">
+            <marquee direction="left">
+                <img src="./SQL1.jpeg" alt="SQL"></marquee>
+            <marquee direction="left">
+                <img src="./java.png" alt="Java"></marquee>
+            <marquee direction="right">
+                <img src="./Python.jpeg" alt="Python"></marquee>
+            <marquee direction="right">
+                <img src="webdevelopment.png" alt="Web"></marquee>
+        </div>
+    </section>
+
+    <section id="project" class="page">
+        <h1>Sales Analytics Dashboard using Power BI</h1>
+        <pre>The Sales Analytics project is a data analysis project built to analyze sales performance and generate business insights</pre>
+        <pre>from raw sales data using <strong>Python, SQL, and Power BI.</strong></pre>
+        <pre>● Collected and cleaned the dataset by removing null values and duplicates</pre>
+        <pre>● Analyzed sales trends, profit analysis, top-performing products, and regional performance</pre>
+        <pre>● Created interactive dashboards and visualizations like charts, KPI cards, maps, and slicers</pre>
+        <pre>● Used Python for data cleaning + analysis, SQL for querying, Power BI for dashboard & visuals</pre>
+        
+        <button class="img-btn">
+            Click to view Dashboard
+            <img id="s" src="./Sales_project.png" alt="Dashboard">
+        </button>
+
+        <!-- <hr style="margin: 50px 0; border: 1px solid palevioletred;"> -->
+
+        <h1>Full-Stack E-Commerce Application</h1>
+        <pre>I developed a Full Stack E-Commerce web application using <strong>Django, Python, and MySQL</strong>.</pre>
+        <pre>The main objective was to understand how frontend, backend, and database components work together.</pre>
+        <pre>● User authentication: Registration and Login system</pre>
+        <pre>● Users can browse products, view product details, add products to cart, and place orders</pre>
+        <pre>● Django for backend logic, URL routing, views, and database operations</pre>
+        <pre>● HTML and CSS for responsive frontend web pages</pre>
+        <pre>● Integrated MySQL database with Django using Django ORM</pre>
+        <pre>● Performed CRUD operations: Create, Read, Update, Delete product records</pre>
+        
+        <button class="img-btn">
+            Click to View Image
+            <!-- <img src="./E-Commerece.png" alt="E-Commerce App"> -->
+            <!-- <img src="./E-Commercelink.png" alt="E-CommerceLink"> -->
+            <img src="./Mobiles.png">
+        </button>
+    </section>
+    <details class="code-box">
+    <summary class="code-btn">View Code - manage.py</summary>
+    <pre><code>#!/usr/bin/env python
+"""Django's command-line utility for administrative tasks."""
+import os
+import sys
+
+def main():
+    """Run administrative tasks."""
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Eshop.settings')
+    try:
+        from django.core.management import execute_from_command_line
+    except ImportError as exc:
+        raise ImportError(
+            "Couldn't import Django. Are you sure it's installed and "
+            "available on my PYTHONPATH environment variable? Did I "
+            "forget to activate a virtual environment?"
+        ) from exc
+    execute_from_command_line(sys.argv)
+
+if __name__ == '__main__':
+    main()</code></pre>
+</details>
+
+<h1>Hotel Booking Cancellation Prediction using ML</h1>
+
+<pre>The Hotel Booking Cancellation Prediction project is a machine learning-based academic project used to predict whether a hotel booking will be canceled or not.</pre>
+<pre>The main objective was to help hotels reduce revenue loss by identifying possible booking cancellations in advance.</pre>
+
+<h3>Work Done:</h3>
+<pre>● Collected and preprocessed the dataset by handling missing values, removing duplicates</pre>
+<pre>● Converted categorical data into numerical format for model training</pre>
+<pre>● Performed exploratory data analysis to understand customer behavior and booking patterns</pre>
+<pre>● Used Python libraries: Pandas, NumPy, and Scikit-learn for data preprocessing and model building</pre>
+<pre>● Features used: booking date, lead time, customer type, room type, and payment details</pre>
+<pre>● Trained the ML model and evaluated performance using accuracy metrics</pre>
+
+<h3>Output:</h3>
+<pre>1 → Booking likely to be canceled</pre>
+<pre>0 → Booking not likely to be canceled</pre>
+    <section id="connect" class="page">
+        <nav id="f">
+            <a href="https://www.linkedin.com/in/chinmay-maddela-7bab802a4">LinkedIn</a>
+            <h2>Email: maddelachinmay@gmail.com</h2>
+            <a href="https://github.com/maddelachinmayasai">GitHub</a>
+        </nav>
+    </section>
+</body> 
+</html>
